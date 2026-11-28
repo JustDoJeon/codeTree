@@ -42,7 +42,7 @@ public class Main {
                     dir = 3;
                 }
 
-                for(int t=0; t<num; i++) {
+                for(int t=0; t<num; t++) {
                     x = x + dx[dir];
                     y = y + dy[dir];
 
