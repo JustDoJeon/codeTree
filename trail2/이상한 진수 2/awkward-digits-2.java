@@ -1,5 +1,4 @@
 
-
 import java.io.*;
 import java.util.*;
 
@@ -10,8 +9,8 @@ public class Main {
         BufferedReader br = new BufferedReader(new InputStreamReader(System.in));
         String s = br.readLine();
 
-        int answer = calculateBinary(s);
-
+        int answer = 0;
+        
         for(int i=0;  i<s.length(); i++){
 
             StringBuilder sb = new StringBuilder(s);
