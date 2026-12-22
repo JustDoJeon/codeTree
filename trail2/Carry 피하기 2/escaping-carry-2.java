@@ -18,7 +18,7 @@ public class Main {
             arr[i] = Integer.parseInt(st.nextToken());
         }
 
-        int maxSum = Integer.MIN_VALUE;
+        int maxSum = -1;
 
         for (int i = 0; i < n; i++) {
             for (int j = i + 1; j < n; j++) {
